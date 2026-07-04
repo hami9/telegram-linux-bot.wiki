@@ -131,4 +131,4 @@ The embedded AI core is bound to a immutable system instruction layout that gove
 
 For active system kernel updates, upstream pull requests, or to discuss structural configurations, map your clients to our official community channel:
 
-🌐 **Telegram:** [[@ssh_to_mylinux](https://www.google.com/search?q=https://t.me/ssh_to_mylinux)](https://www.google.com/search?q=https://t.me/ssh_to_mylinux)
+🌐 **Telegram:** @ssh_to_mylinux
