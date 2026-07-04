@@ -6,16 +6,6 @@ Welcome to the official system documentation wiki for the Telegram Linux Termina
 
 ---
 
-## 📑 Table of Contents
-
-1. [[Overview](https://www.google.com/search?q=%23-1-overview)]
-2. [[Privilege & Access Control System](https://www.google.com/search?q=%23-2-privilege--access-control-system)]
-3. [[System Command Manual (Man Pages)](https://www.google.com/search?q=%23-3-system-command-manual-man-pages)]
-4. [[Gemini AI Core Architecture](https://www.google.com/search?q=%23-4-gemini-ai-core-architecture)]
-5. [[Troubleshooting & Error Logs](https://www.google.com/search?q=%23-5-troubleshooting--error-logs)]
-
----
-
 ## 🔍 1. Overview
 
 This bot is an advanced automation and moderation utility for Telegram groups and channels, built using the asynchronous `Pyrogram` framework and powered by Google's `gemini-2.5-flash` model.
